@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BMH231 dersinde işlenen web programlama kavramlarının aranabilir sözlüğü">
+  <title>BMH231 Kavram Sözlüğü - Ad Soyad</title>
+  <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
+</head>
+<body>
+  <header class="ust-bolge">
+    <div class="baslik-kutusu">
+      <p class="ders-etiketi">BMH231 · Web Programlama</p>
+      <h1>BMH231 Kavram Sözlüğü</h1>
+      <p class="aciklama">Web programlama dersindeki temel kavramları arayın, haftalara göre süzün ve hızlıca gözden geçirin.</p>
+      <p class="ogrenci-bilgisi">Hazırlayan: Ad Soyad · Öğrenci No: 000000000</p>
+    </div>
+  </header>
+
+  <section class="arac-cubugu" aria-label="Kavram araçları">
+    <div class="arama-kutusu">
+      <label for="arama">Kavram veya tanım ara</label>
+      <input id="arama" type="search" placeholder="Örneğin: JSON, fetch, HTTP..." autocomplete="off">
+    </div>
+
+    <div class="hafta-kutusu">
+      <span class="hafta-baslik">Hafta süzgeci</span>
+      <div id="hafta-dugmeleri" class="hafta-dugmeleri" aria-label="Hafta süzgeci">
+        <button type="button" class="hafta-dugmesi secili" data-hafta="hepsi" aria-pressed="true">Tümü</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="3" aria-pressed="false">Hafta 3</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="4" aria-pressed="false">Hafta 4</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="5" aria-pressed="false">Hafta 5</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="6" aria-pressed="false">Hafta 6</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="7" aria-pressed="false">Hafta 7</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="8" aria-pressed="false">Hafta 8</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="9" aria-pressed="false">Hafta 9</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="10" aria-pressed="false">Hafta 10</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="11" aria-pressed="false">Hafta 11</button>
+        <button type="button" class="hafta-dugmesi" data-hafta="12" aria-pressed="false">Hafta 12</button>
+      </div>
+    </div>
+
+    <button id="tema-dugmesi" class="tema-dugmesi" type="button" aria-pressed="false">
+      Koyu tema
+    </button>
+  </section>
+
+  <main>
+    <div class="sonuc-basligi">
+      <h2>Kavramlar</h2>
+      <p id="sonuc-sayisi" role="status" aria-live="polite">Kavramlar yükleniyor...</p>
+    </div>
+    <div id="kart-kapsayici" class="kart-kapsayici"></div>
+  </main>
+
+  <footer>
+    <p>BMH231 · Web Programlama · 2026–2027 Güz</p>
+    <p>Ad Soyad · Öğrenci No: 000000000</p>
+  </footer>
+</body>
+</html>
