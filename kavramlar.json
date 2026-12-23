@@ -1,290 +1,290 @@
 [
   {
     "id": 1,
-    "terim": "DNS",
-    "ingilizce": "Domain Name System",
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
     "hafta": 3,
-    "tanim": "Alan adlarını sunucuların IP adreslerine dönüştüren dağıtık sistemdir.",
-    "ornek": "Tarayıcıya bozok.edu.tr yazıldığında DNS, adresin IP numarasını bulur."
+    "tanim": "Bir kaynağın şema, ana makine, port, yol, sorgu dizesi ve parça gibi bölümlerle bulunmasını sağlayan adres biçimidir.",
+    "ornek": "https://api.ornek.com.tr:8443/v1/urunler?kategori=kitap#yorumlar adresinde şema, ana makine, port, yol, sorgu ve parça bulunur."
   },
   {
     "id": 2,
-    "terim": "HTTP",
-    "ingilizce": "Hypertext Transfer Protocol",
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
     "hafta": 3,
-    "tanim": "İstemci ile sunucu arasındaki isteğin ve yanıtın nasıl aktarılacağını belirleyen protokoldür.",
-    "ornek": "Tarayıcı bir web sayfasını almak için sunucuya HTTP isteği gönderir."
+    "tanim": "Alan adlarını sunucunun IP adresine dönüştüren dağıtık ad çözümleme sistemidir.",
+    "ornek": "Tarayıcı bozok.edu.tr adresini çözümleyerek sunucunun IP adresini bulur."
   },
   {
     "id": 3,
-    "terim": "Durum Kodu",
-    "ingilizce": "Status Code",
+    "terim": "HTTP ve HTTPS",
+    "ingilizce": "Hypertext Transfer Protocol / Secure",
     "hafta": 3,
-    "tanim": "Sunucunun isteği nasıl sonuçlandırdığını üç basamaklı sayılarla bildiren koddur.",
-    "ornek": "200 isteğin başarılı olduğunu, 404 ise istenen kaynağın bulunmadığını gösterir."
+    "tanim": "HTTP, istemci ile sunucu arasındaki isteğin ve yanıtın aktarılmasını sağlar; HTTPS ise TLS ile şifreli ve güvenli bağlantı kurar.",
+    "ornek": "https://bozok.edu.tr adresindeki s harfi, bağlantının TLS ile korunmasını gösterir."
   },
   {
     "id": 4,
-    "terim": "Git",
-    "ingilizce": "Git",
-    "hafta": 4,
-    "tanim": "Dosyalardaki değişiklikleri zaman içinde kaydeden dağıtık sürüm kontrol sistemidir.",
-    "ornek": "Bir projedeki düzenlemeler commit ile kalıcı bir sürüm olarak kaydedilir."
+    "terim": "Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun HTTP isteğini nasıl sonuçlandırdığını üç basamaklı bir sayı ile bildiren koddur.",
+    "ornek": "200 isteğin başarılı olduğunu, 404 istenen kaynağın bulunmadığını, 500 ise sunucu hatası olduğunu gösterir."
   },
   {
     "id": 5,
-    "terim": "Commit",
-    "ingilizce": "Commit",
+    "terim": "Versiyon Kontrolü",
+    "ingilizce": "Version Control",
     "hafta": 4,
-    "tanim": "Projedeki seçilen değişikliklerin açıklamalı bir kayıtla Git geçmişine eklenmesidir.",
-    "ornek": "Yeni bir arama özelliği tamamlanınca bu değişiklikler için bir commit oluşturulur."
+    "tanim": "Dosyalardaki değişiklikleri zaman içinde kaydeden, eski bir duruma dönmeyi ve birden çok kişinin aynı proje üzerinde çalışmasını sağlayan yazılımdır.",
+    "ornek": "Bir hata oluştuğunda hangi değişikliğin sorumlu olduğunu geçmiş kayıtlarından incelemek mümkündür."
   },
   {
     "id": 6,
-    "terim": "GitHub",
-    "ingilizce": "GitHub",
+    "terim": "Git",
+    "ingilizce": "Git",
     "hafta": 4,
-    "tanim": "Git depolarını çevrimiçi olarak barındıran, iş birliği ve proje yönetimi sağlayan platformdur.",
-    "ornek": "Bir ekip GitHub üzerinden kodu paylaşır, inceleme ister ve sorunları takip eder."
+    "tanim": "Bilgisayarında çalışan, dağıtık ve açık kaynaklı bir sürüm kontrol sistemidir.",
+    "ornek": "Git, internet bağlantısı olmasa da yerel depoda değişiklikleri kaydedebilir."
   },
   {
     "id": 7,
-    "terim": "Semantik HTML",
-    "ingilizce": "Semantic HTML",
-    "hafta": 5,
-    "tanim": "İçeriğin anlamını açıklayan header, main, article ve footer gibi anlamlı etiketleri kullanmaktır.",
-    "ornek": "Bir haberin ana içeriği article etiketiyle, sayfa başlığı header etiketiyle belirtilir."
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Hazırlık alanındaki seçilen değişikliklerin açıklamalı bir kayıtla Git geçmişine eklenmesidir.",
+    "ornek": "Arama özelliği tamamlandığında değişiklikler bir commit ile kaydedilir."
   },
   {
     "id": 8,
-    "terim": "Flexbox",
-    "ingilizce": "Flexbox",
-    "hafta": 5,
-    "tanim": "Öğeleri tek boyutlu bir eksen boyunca hizalamaya ve dağıtmaya yarayan CSS düzen sistemidir.",
-    "ornek": "Araç çubuğundaki arama kutusu ve düğmeler flex-wrap ile alt satıra geçebilir."
+    "terim": "GitHub",
+    "ingilizce": "GitHub",
+    "hafta": 4,
+    "tanim": "Git depolarını internette barındıran, paylaşma ve iş birliği sağlayan bir hizmettir.",
+    "ornek": "Yerel Git deposu GitHub'a gönderilir ve takım üyeleri uzak depodan aynı proje sürümünü alır."
   },
   {
     "id": 9,
-    "terim": "CSS Grid",
-    "ingilizce": "CSS Grid",
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
     "hafta": 5,
-    "tanim": "Satır ve sütunlardan oluşan iki boyutlu bir düzen kurmaya sağlayan CSS sistemidir.",
-    "ornek": "Kart listesi Grid ile geniş ekranda çok sütunlu, küçük ekranda tek sütunlu olur."
+    "tanim": "Web sayfasının yapısını ve içeriğini tanımlayan işaretleme dilidir.",
+    "ornek": "Başlık, paragraf, bağlantı ve form gibi öğeler HTML ile belirtilir."
   },
   {
     "id": 10,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "İçeriğin anlamını header, nav, main, article ve footer gibi anlamlı öğelerle açıklamaktır.",
+    "ornek": "Bir sayfanın ana içeriği main, bir haber maddesi article öğesiyle işaretlenir."
+  },
+  {
+    "id": 11,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 5,
+    "tanim": "HTML öğelerinin rengini, boyutunu, aralığını ve yerleşimini belirleyen biçimlendirme dilidir.",
+    "ornek": "CSS seçicisiyle tüm kartlara ortak kenarlık, dolgu ve gölge uygulanır."
+  },
+  {
+    "id": 12,
+    "terim": "Kutu Modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "Bir HTML öğesinin içerik, dolgu, kenarlık ve kenar boşluğu katmanlarından oluşan boyutlandırma modelidir.",
+    "ornek": "box-sizing: border-box kullanıldığında genişlik, dolgu ve kenarlığı birlikte kapsar."
+  },
+  {
+    "id": 13,
+    "terim": "Flexbox ve Grid",
+    "ingilizce": "Flexbox and CSS Grid",
+    "hafta": 5,
+    "tanim": "Flexbox tek boyutlu satır veya sütun yerleşimleri için, Grid ise iki boyutlu satır ve sütun düzenleri için kullanılır.",
+    "ornek": "Araç çubuğu Flexbox ile, kavram kartları Grid ile düzenlenebilir."
+  },
+  {
+    "id": 14,
+    "terim": "JavaScript",
+    "ingilizce": "JavaScript",
+    "hafta": 6,
+    "tanim": "Web sayfalarına davranış kazandıran, tarayıcıların doğrudan çalıştırdığı dinamik ve çok paradigmalı programlama dilidir.",
+    "ornek": "JavaScript ile düğmeye tıklanınca bir kart eklenebilir veya tema değiştirilebilir."
+  },
+  {
+    "id": 15,
+    "terim": "Dizi ve Nesne",
+    "ingilizce": "Array and Object",
+    "hafta": 6,
+    "tanim": "Dizi sıralı değerler topluluğu, nesne ise anahtar-değer çiftlerinden oluşan yapıdır.",
+    "ornek": "Kavramlar dizisi içinde her kavram, terim ve tanım alanları bulunan bir nesne olarak tutulur."
+  },
+  {
+    "id": 16,
     "terim": "DOM",
     "ingilizce": "Document Object Model",
     "hafta": 6,
     "tanim": "HTML belgesinin JavaScript'in okuyup değiştirebildiği nesne ağacıdır.",
-    "ornek": "JavaScript, DOM üzerinden bir düğmenin metnini veya bir kartın sınıfını değiştirebilir."
+    "ornek": "document.createElement ile yeni bir article öğesi oluşturulup DOM'a eklenebilir."
   },
   {
-    "id": 11,
+    "id": 17,
     "terim": "Olay Dinleyici",
     "ingilizce": "Event Listener",
     "hafta": 6,
-    "tanim": "Bir düğme tıklama veya giriş alanı yazma gibi olay gerçekleştiğinde çalışacak işlevi bağlar.",
-    "ornek": "Arama kutusuna input olayı dinleyicisi eklenince her yazışta liste yenilenir."
+    "tanim": "Bir düğme tıklama veya giriş yazma gibi olay gerçekleştiğinde çalışacak işlevi bir öğeye bağlar.",
+    "ornek": "Arama kutusuna input olayı dinleyicisi eklenince her yazışta filtreleme yapılır."
   },
   {
-    "id": 12,
-    "terim": "createElement",
-    "ingilizce": "createElement",
-    "hafta": 6,
-    "tanim": "JavaScript ile DOM'da yeni bir HTML öğesi oluşturmayı sağlayan yöntemdir.",
-    "ornek": "Kart oluşturmak için document.createElement('article') çağrısı yapılır."
-  },
-  {
-    "id": 13,
-    "terim": "fetch",
-    "ingilizce": "fetch",
+    "id": 18,
+    "terim": "Senkron ve Asenkron",
+    "ingilizce": "Synchronous and Asynchronous",
     "hafta": 7,
-    "tanim": "Tarayıcıdan ağ isteği göndermek ve yanıtı almak için kullanılan Web API yöntemidir.",
-    "ornek": "fetch('kavramlar.json') çağrısı yerel JSON dosyasını istemek için kullanılır."
+    "tanim": "Senkron kod bir önceki satırın bitmesini bekler; asenkron kod uzun süren işlemi başlatıp ana iş parçacığını serbest bırakır.",
+    "ornek": "Ağ isteği beklenirken asenkron kod, sayfanın düğmelere yanıt vermesini sağlar."
   },
   {
-    "id": 14,
-    "terim": "JSON",
-    "ingilizce": "JavaScript Object Notation",
+    "id": 19,
+    "terim": "Olay Döngüsü",
+    "ingilizce": "Event Loop",
     "hafta": 7,
-    "tanim": "Veriyi anahtar-değer biçiminde taşıyan, metin tabanlı ve dil bağımsız bir veri biçimidir.",
-    "ornek": "Bir kavramın terim ve tanım alanları JSON nesnesinde saklanabilir."
+    "tanim": "Tarayıcı veya Node.js'in çağrı yığınını ve görev ile mikro görev kuyruklarını izleyerek asenkron işleri sıraya sokan mekanizmadır.",
+    "ornek": "Promise mikro görevi, setTimeout makro görevinden önce çalışabilir."
   },
   {
-    "id": 15,
-    "terim": "async / await",
-    "ingilizce": "async / await",
-    "hafta": 7,
-    "tanim": "Asenkron işlemleri daha okunur biçimde beklemek ve sonuçlarını işlemek için kullanılan sözdizimidir.",
-    "ornek": "await fetch(...) yazımı ağ yanıtı gelene kadar işlemi bekletir."
-  },
-  {
-    "id": 16,
+    "id": 20,
     "terim": "Promise",
     "ingilizce": "Promise",
     "hafta": 7,
     "tanim": "Asenkron bir işlemin gelecekte başarılı veya başarısız sonuç üreteceğini temsil eden nesnedir.",
-    "ornek": "fetch işlevi ağ isteğinin sonucunu temsil eden bir Promise döndürür."
-  },
-  {
-    "id": 17,
-    "terim": "try / catch",
-    "ingilizce": "try / catch",
-    "hafta": 7,
-    "tanim": "Kodun olası hatalarını yakalamak ve kullanıcıya anlaşılır bir tepki vermek için kullanılan yapıdır.",
-    "ornek": "fetch başarısız olursa catch bloğundaki hata iletisi ekrana gösterilir."
-  },
-  {
-    "id": 18,
-    "terim": "response.ok",
-    "ingilizce": "Response.ok",
-    "hafta": 7,
-    "tanim": "HTTP yanıtının 200 ile 299 arasındaki başarılı bir durum koduna sahip olup olmadığını gösteren özelliktir.",
-    "ornek": "response.ok false ise HTTP 404 hatası açıkça oluşturulabilir."
-  },
-  {
-    "id": 19,
-    "terim": "JavaScript Modülü",
-    "ingilizce": "JavaScript Module",
-    "hafta": 8,
-    "tanim": "Kodun ayrı dosyalara bölünerek dışa aktarılan ve içe aktarılan işlevlerle yeniden kullanılmasını sağlar.",
-    "ornek": "Bir veri yardımcı işlevi modül olarak dışa aktarılıp başka bir dosyada kullanılabilir."
-  },
-  {
-    "id": 20,
-    "terim": "NPM",
-    "ingilizce": "Node Package Manager",
-    "hafta": 8,
-    "tanim": "JavaScript paketlerini kurmaya, sürümlemeye ve proje bağımlılıklarını yönetmeye yarayan araçtır.",
-    "ornek": "npm install komutu package.json dosyasındaki bağımlılıkları indirir."
+    "ornek": "fetch işlevi ağ yanıtını temsil eden bir Promise döndürür."
   },
   {
     "id": 21,
-    "terim": "Build",
-    "ingilizce": "Build",
-    "hafta": 8,
-    "tanim": "Kaynak kodun tarayıcının kullanabileceği üretim dosyalarına dönüştürülmesi sürecidir.",
-    "ornek": "Bir frontend projesi build aşamasında küçültülmüş ve optimize edilmiş dosyalar üretir."
+    "terim": "async / await",
+    "ingilizce": "async / await",
+    "hafta": 7,
+    "tanim": "Asenkron işlemleri daha okunur biçimde beklemek ve try/catch ile hataları ele almak için kullanılan sözdizimidir.",
+    "ornek": "await fetch('kavramlar.json') çağrısı yanıt gelene kadar bekler."
   },
   {
     "id": 22,
-    "terim": "Bileşen",
-    "ingilizce": "Component",
-    "hafta": 9,
-    "tanim": "Arayüzün bağımsız, yeniden kullanılabilir bir parçasını temsil eden yapı birimidir.",
-    "ornek": "Bir arama kutusu ve sonuç kartları ayrı bileşenler olarak tasarlanabilir."
+    "terim": "İnternet ve Web",
+    "ingilizce": "Internet and Web",
+    "hafta": 8,
+    "tanim": "İnternet TCP/IP ile ağları birbirine bağlayan altyapıdır; Web ise bu altyapı üzerinde HTTP ile çalışan bağlantılı belgelerden oluşan uygulamadır.",
+    "ornek": "Web sitesi internet üzerinden erişilir, ancak e-posta ve SSH gibi web dışı hizmetler de interneti kullanır."
   },
   {
     "id": 23,
-    "terim": "Durum",
-    "ingilizce": "State",
-    "hafta": 9,
-    "tanim": "Bir arayüzün o anki davranışını ve görünümünü belirleyen değişen veri kümesidir.",
-    "ornek": "Seçili hafta ve arama metni, sözlük uygulamasının durumunu temsil eder."
+    "terim": "Statik ve Dinamik İçerik",
+    "ingilizce": "Static and Dynamic Content",
+    "hafta": 8,
+    "tanim": "Statik içerik sunucudaki hazır dosya olarak herkese aynı gelir; dinamik içerik her istekte bir program tarafından üretilir.",
+    "ornek": "Bir fotoğraf statik, öğrencinin not listesini oluşturan OBS sayfası dinamik içeriktir."
   },
   {
     "id": 24,
-    "terim": "Reaktiflik",
-    "ingilizce": "Reactivity",
+    "terim": "Frontend Framework",
+    "ingilizce": "Frontend Framework",
     "hafta": 9,
-    "tanim": "Durum değiştiğinde arayüzün ilgili parçalarının otomatik olarak güncellenmesidir.",
-    "ornek": "Arama metni değişince filtrelenmiş kartlar reaktif sistemde kendiliğinden yeniden çizilir."
+    "tanim": "Tarayıcıda çalışan arayüzleri bileşenlerle, bildirimsel olarak kurmayı ve veri değişince ekranı kendiliğinden güncellemeyi sağlayan JavaScript aracıdır.",
+    "ornek": "React, Vue ve Angular arayüzün durumdan türetilmesini sağlayan frontend framework'leridir."
   },
   {
     "id": 25,
-    "terim": "SSR",
-    "ingilizce": "Server-Side Rendering",
-    "hafta": 10,
-    "tanim": "Sayfa HTML'inin istemciye gönderilmeden önce sunucuda üretilmesidir.",
-    "ornek": "Bir haber sayfası sunucuda oluşturulup hazır HTML olarak tarayıcıya gönderilebilir."
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Kendi görünümü, verisi ve davranışı olan, yeniden kullanılabilen arayüz parçasıdır.",
+    "ornek": "Bir kavram kartı, tüm kartlar için tek yerde tanımlanan bir bileşen olabilir."
   },
   {
     "id": 26,
-    "terim": "CSR",
-    "ingilizce": "Client-Side Rendering",
-    "hafta": 10,
-    "tanim": "Sayfa içeriğinin tarayıcıdaki JavaScript'in DOM'u değiştirmesiyle oluşturulmasıdır.",
-    "ornek": "Bu sözlükte kartlar JSON alındıktan sonra tarayıcıda JavaScript ile üretilir."
+    "terim": "Props ve Durum",
+    "ingilizce": "Props and State",
+    "hafta": 9,
+    "tanim": "Props üst bileşenden alt bileşene aktarılan veri; durum ise bileşenin o anki davranışını ve görünümünü belirleyen değişen veridir.",
+    "ornek": "Kavram kartına terim prop olarak geçilirken seçili hafta durumda tutulur."
   },
   {
     "id": 27,
-    "terim": "Statik Site",
-    "ingilizce": "Static Site",
+    "terim": "Render",
+    "ingilizce": "Render",
     "hafta": 10,
-    "tanim": "Her kullanıcı için aynı dosyaların sunulduğu, önceden üretilmiş HTML, CSS ve JavaScript içerikidir.",
-    "ornek": "GitHub Pages'te yayınlanan düz HTML sitesi statik bir örnektir."
+    "tanim": "Verinin ve şablonun birleştirilerek kullanıcının göreceği HTML'e dönüştürülmesidir.",
+    "ornek": "Kavram listesi ve kart şablonu birleşince altı kartlık HTML üretilir."
   },
   {
     "id": 28,
-    "terim": "Meta-framework",
-    "ingilizce": "Meta-framework",
+    "terim": "CSR, SSR ve SSG",
+    "ingilizce": "Client-Side, Server-Side and Static Site Rendering",
     "hafta": 10,
-    "tanim": "React veya Vue gibi temel frontend araçlarının üzerine yönlendirme ve üretim özellikleri ekleyen çerçevedir.",
-    "ornek": "Next.js, React üzerine sunucu tarafı render ve yönlendirme özellikleri ekler."
+    "tanim": "CSR HTML'i tarayıcıda; SSR kullanıcı isteğinde sunucuda; SSG ise build sırasında önceden üretir.",
+    "ornek": "Yönetim paneli CSR, sık değişen haber sayfası SSR, belge sitesi ise SSG için uygundur."
   },
   {
     "id": 29,
-    "terim": "API",
-    "ingilizce": "Application Programming Interface",
-    "hafta": 11,
-    "tanim": "Farklı yazılımların belirlenmiş kurallar üzerinden birbirinden veri istemesini veya işlem yapmasını sağlar.",
-    "ornek": "Bir hava durumu uygulaması API üzerinden şehirlerin güncel hava verisini alır."
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-framework",
+    "hafta": 10,
+    "tanim": "React veya Vue gibi frontend araçlarının üzerine yönlendirme, render stratejisi ve üretim özellikleri ekleyen çerçevedir.",
+    "ornek": "Next.js React için, Nuxt ise Vue için meta-framework'tür."
   },
   {
     "id": 30,
-    "terim": "REST",
-    "ingilizce": "Representational State Transfer",
+    "terim": "Backend",
+    "ingilizce": "Backend",
     "hafta": 11,
-    "tanim": "Kaynakları URL'lerle temsil eden ve HTTP yöntemlerini kullanan bir API tasarım yaklaşımıdır.",
-    "ornek": "GET /kavramlar isteği kavram listesini, POST /kavramlar ise yeni kayıt eklemeyi ifade edebilir."
+    "tanim": "İstekleri karşılayan, kimlik ve yetkiyi denetleyen, veriyi doğrulayan, iş kurallarını uygulayan ve yanıt üreten sunucu tarafı programdır.",
+    "ornek": "Bir not girişinde backend oturumu denetler, notun aralığını doğrular ve veritabanına yazar."
   },
   {
     "id": 31,
-    "terim": "Endpoint",
-    "ingilizce": "Endpoint",
+    "terim": "Yönlendirme ve Ara Katman",
+    "ingilizce": "Routing and Middleware",
     "hafta": 11,
-    "tanim": "Bir API isteğinin gönderildiği belirli URL ve yöntem birleşimidir.",
-    "ornek": "GET /api/kavramlar bir API'nin kavramları döndüren endpointidir."
+    "tanim": "Yönlendirme gelen isteğin adresini ve yöntemini işlevle eşleştirir; ara katman ise asıl işlevden önce oturum, kayıt veya sıkıştırma gibi ortak adımları çalıştırır.",
+    "ornek": "GET /api/kavramlar isteği listeleme işlevine yönlendirilip önce kimlik denetimi ara katmanından geçebilir."
   },
   {
     "id": 32,
-    "terim": "Veritabanı",
-    "ingilizce": "Database",
-    "hafta": 12,
-    "tanim": "Yapılandırılmış verilerin güvenilir biçimde saklandığı, sorgulandığı ve güncellendiği sistemdir.",
-    "ornek": "Bir kullanıcı kayıt uygulaması hesap bilgilerini ilişkisel bir veritabanında tutabilir."
+    "terim": "ORM ve MVC",
+    "ingilizce": "Object-Relational Mapping and Model-View-Controller",
+    "hafta": 11,
+    "tanim": "ORM veritabanı tablolarını nesneler gibi kullanmayı sağlar; MVC ise veriyi model, kullanıcı sonucunu view ve isteği yöneten mantığı controller olarak ayırır.",
+    "ornek": "Kavram.tumu() çağrısı ORM tarafından SQL'e çevrilirken controller ilgili modeli kullanıp JSON görünümü döndürür."
   },
   {
     "id": 33,
-    "terim": "Tablo",
-    "ingilizce": "Table",
+    "terim": "Veritabanı ve VTYS",
+    "ingilizce": "Database and DBMS",
     "hafta": 12,
-    "tanim": "Veritabanında satır ve sütunlarla düzenlenmiş, aynı türden kayıtları tutan yapıdır.",
-    "ornek": "Kullanicilar tablosunda her satır bir kullanıcıyı, her sütun bir kullanıcı alanını temsil eder."
+    "tanim": "Veritabanı düzenli saklanan veri topluluğu; VTYS ise veriyi yöneten, sorguları çalıştıran, eş zamanlı erişimi düzenleyen ve yedek sağlayan yazılımdır.",
+    "ornek": "PostgreSQL, MySQL ve MongoDB birer VTYS'dir."
   },
   {
     "id": 34,
-    "terim": "SQL",
-    "ingilizce": "Structured Query Language",
+    "terim": "Tablo, Satır ve Sütun",
+    "ingilizce": "Table, Row and Column",
     "hafta": 12,
-    "tanim": "İlişkisel veritabanlarında veri sorgulamak, eklemek, değiştirmek ve silmek için kullanılan dilidir.",
-    "ornek": "SELECT * FROM kavramlar sorgusu kavramlar tablosundaki tüm kayıtları getirir."
+    "tanim": "İlişkisel veritabanında tablo kayıtları tutar; satır bir varlığı, sütun ise bir özelliği ve veri türünü temsil eder.",
+    "ornek": "Kavramlar tablosunun her satırı bir kavramı, hafta sütunu ise kavramın haftasını gösterir."
   },
   {
     "id": 35,
-    "terim": "Birincil Anahtar",
-    "ingilizce": "Primary Key",
+    "terim": "Birincil ve Yabancı Anahtar",
+    "ingilizce": "Primary and Foreign Key",
     "hafta": 12,
-    "tanim": "Bir tablodaki her satırı benzersiz biçimde tanımlayan sütun veya sütun grubudur.",
-    "ornek": "Kavramlar tablosundaki id sütunu birincil anahtar olarak her kavramı ayırabilir."
+    "tanim": "Birincil anahtar her satırı benzersiz tanımlar; yabancı anahtar başka bir tablonun birincil anahtarına bağlanarak tablolar arasındaki ilişkiyi kurar.",
+    "ornek": "Kavramlar tablosundaki id birincil anahtar, yorum tablosundaki kavram_id yabancı anahtar olabilir."
   },
   {
     "id": 36,
-    "terim": "Yabancı Anahtar",
-    "ingilizce": "Foreign Key",
+    "terim": "SQL ve NoSQL",
+    "ingilizce": "SQL and NoSQL",
     "hafta": 12,
-    "tanim": "Bir tablodaki satırı başka tablonun birincil anahtarına bağlayan sütundur.",
-    "ornek": "Bir yorum tablosundaki kullanici_id alanı, Kullanicilar tablosundaki id alanına bağlanabilir."
+    "tanim": "SQL ilişkisel tablolarda veri işlemleri için kullanılır; NoSQL, belge, anahtar-değer, sütun veya grafik gibi esnek veri modelleri sunar.",
+    "ornek": "SELECT sorgusu SQL'de veri okurken MongoDB belge tabanlı, Redis ise anahtar-değer tabanlı bir NoSQL sistemidir."
   }
 ]
