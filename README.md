@@ -7,7 +7,7 @@ BMH231 Web Programlama dersinde işlenen kavramları aramayı ve haftaya göre s
 - `index.html`: Semantik sayfa iskeleti
 - `stil.css`: Duyarlı görünüm ve açık/koyu tema
 - `betik.js`: JSON verisini çekme, kart üretme, arama ve hafta süzgeci
-- `kavramlar.json`: 30 kavramlık veri seti
+- `kavramlar.json`: 36 kavramlık veri seti
 
 ## Çalıştırma
 
