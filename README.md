@@ -15,7 +15,7 @@ Tarayıcıda `index.html` dosyasını doğrudan açmak `fetch` isteğini çalı�
 
 ## Öğrenci bilgileri
 
-- Ad Soyad: Ad Soyad
-- Öğrenci No: 000000000
-- GitHub depo adresi: (GitHub adresinizi buraya ekleyin)
-- Yayındaki site: (GitHub Pages adresinizi buraya ekleyin)
+- Ad Soyad: İsmail Savcı
+- Öğrenci No: 16008125065
+- GitHub depo adresi: https://github.com/ismailsvc/bmh231_final
+- Yayındaki site: https://ismailsvc.github.io/bmh231_final/
